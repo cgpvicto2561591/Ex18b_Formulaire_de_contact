@@ -1,0 +1,64 @@
+.flex-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+    gap: 20px;
+    border: 2px solid #000;
+    background-image: url(../img/backgroundIMGJackyblibliotheque.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: top;
+    color: white;
+    text-shadow: #12048d 1px 0 8px;
+}
+.big{
+    font-size: 2em;
+    font-weight: bold;
+}
+input:focus + #thuglife {
+  display: block;
+  height: 300px;
+  width: 200px;
+  transform: translate(250px, -130px)
+    
+}
+
+
+input:focus {
+  
+ border: 5px solid red;
+}
+
+textarea:focus {
+  border: 5px solid red;
+}
+
+select:focus {
+  border: 5px solid red;
+}
+button{
+    background-image: url(../img/image.png);
+    border: 2px solid black;
+    
+      color: rgb(0, 0, 0);
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-weight: bold;
+  font-size: 24px;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+body{
+  background-color: black;
+}
+#thuglife {
+  display: none;
+  margin: 0;
+}
+
+  
+  

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+    <form action="https://design-web.onrender.com/submit" method="post">
+        <div id="mon-div" class="flex-container">
+            <label class="big">Formulaire de contact</label>
+            <label for="nom-text">Nom</label>
+            <input name="nom-text" type="text" id="nom-text" required minlength="2" maxlength="100"/>
+            <img id="thuglife" src="img/YotonNom.png" alt="Jacky dragon thuglife" width="10" height="10">
+
+
+            <label for="nom-email">email</label>
+            <input name="nom-email" type="email" id="nom-email" pattern="/^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*$/" required/>
+           
+
+            <label for="sujets">Choisissez votre sujet :</label>
+            <select id="sujets" name="sujets" required>
+            <option value="" disabled selected>Sélectionnez un sujet</option>
+            <option value="Animals">Animals</option>
+            <option value="Humains">Humains</option>
+            <option value="Extra-terrestes">Extra-terrestes</option>
+            <!-- <option value="">Quel est le sujet de votre message?</option> -->
+            </select>
+
+            <label for="monTexte">Votre texte :</label>
+
+            <textarea name="monTexte" cols="30" rows="10" required maxlength="500"></textarea>
+            
+              <label for="autre-text">Code postal</label>
+            <input name="autre-text" type="text" id="autre-text" pattern="[A-Za-z]\d[A-Za-z]\s\d[A-Za-z]\d" maxlength="7" />
+            
+            
+            <label for="date">Date de rappel</label>
+            <input name="date" type="date" id="date" required min="2023-11-14"/>
+            
+
+
+            <label for="number">Numéro de référence</label>
+            <input name="number" type="number" id="number" min="100001" max="199999" />
+            
+            <button id="mon-bouton" type="submit">Envoyer</button>
+            
+        </div>
+    </form>
+
+    <script src="./javascript/script.js"></script>
+</body>
+</html>
